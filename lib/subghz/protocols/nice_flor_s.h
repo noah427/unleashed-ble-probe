@@ -4,6 +4,10 @@
 
 #define SUBGHZ_PROTOCOL_NICE_FLOR_S_NAME "Nice FloR-S"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 /**
  * Name of the variant a frame belongs to: the Nice FloR-S decoder also carries Nice One and
  * Nice O-Code, and the history list has to show what the info screen shows.
@@ -92,3 +96,7 @@ SubGhzProtocolStatus
  * @param output Resulting text
  */
 void subghz_protocol_decoder_nice_flor_s_get_string(void* context, FuriString* output);
+
+#ifdef __cplusplus
+}
+#endif

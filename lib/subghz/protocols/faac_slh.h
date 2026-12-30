@@ -5,6 +5,10 @@
 
 #define SUBGHZ_PROTOCOL_FAAC_SLH_NAME "Faac SLH"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 /**
  * Name of the variant the last decoded frame belongs to: the SLH frame is shared by several
  * makers, and the history list has to show what the info screen shows. The maker is resolved
@@ -94,3 +98,7 @@ void subghz_protocol_decoder_faac_slh_get_string(void* context, FuriString* outp
 
 // Reset prog mode vars - faac_slh_reset_prog_mode() is declared in public_api.h
 // TODO: Remake in proper way
+
+#ifdef __cplusplus
+}
+#endif

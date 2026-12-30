@@ -4,6 +4,10 @@
 
 #define SUBGHZ_PROTOCOL_CAME_NAME "CAME"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 /**
  * Name of the variant a frame length belongs to: the CAME decoder also carries Prastel and
  * Airforce remotes, and the history list has to show what the info screen shows.
@@ -65,3 +69,7 @@ SubGhzProtocolStatus
  * @param output Resulting text
  */
 void subghz_protocol_decoder_came_get_string(void* context, FuriString* output);
+
+#ifdef __cplusplus
+}
+#endif
